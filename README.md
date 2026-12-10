@@ -21,19 +21,19 @@ My interests include data analysis, machine learning, artificial intelligence, a
 
 Research project investigating whether controlled changes in medical image characteristics can be detected as data drift using deep-learning representations and one-class classifiers.
 
-**Technologies:** Python, PyTorch, ResNet-18, Scikit-learn
+**Technologies:** Python, PyTorch, ResNet-18, Scikit-learn, NumPy
 
-### Glioma Classification Using Machine Learning
+### [Glioma Classification Using Machine Learning](https://github.com/josegilgg/glioma_ml_classification)
 
 Machine learning project comparing multiple supervised classification models for glioma classification using clinical and molecular data from the TCGA dataset.
 
-**Technologies:** Python, Pandas, Scikit-learn
+**Technologies:** Python, Pandas, Scikit-learn, NumPy, Matplotlib
 
 ### Population Analysis for Urban Investment
 
 Data analysis project investigating population and demographic patterns to support urban investment decision-making.
 
-**Technologies:** Python, Pandas, data analysis and visualisation
+**Technologies:** Python, Pandas, NumPy, Matplotlib
 
 ## Education
 
