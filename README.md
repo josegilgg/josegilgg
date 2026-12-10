@@ -38,7 +38,7 @@ Data analysis project investigating population and demographic patterns to suppo
 ## Education
 
 - **University of Hull** — MSc Data Science & Artificial Intelligence for Healthcare
-- **Tecnológico de Monterrey** — BSc Biomedical Engineering
+- **Tecnológico de Monterrey** — BSc Biomedical Engineering (Expected July 2027)
 
 ## Currently Learning
 
